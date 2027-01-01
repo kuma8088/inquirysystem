@@ -23,7 +23,7 @@ bedrock_model_id             = "apac.amazon.nova-micro-v1:0"
 sqs_queue_name = "inquiry-queue-dev"
 
 # SES (このファイルは.gitignoreに追加済み)
-ses_email = "naoya.iimura@gmail.com"
+ses_email = "you@example.com"
 
 # Step Functions
 state_machine_name = "inquiry-workflow-dev"

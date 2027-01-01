@@ -298,4 +298,4 @@ MIT License
 
 ## 作者
 
-naoya.iimura@gmail.com
+you@example.com
